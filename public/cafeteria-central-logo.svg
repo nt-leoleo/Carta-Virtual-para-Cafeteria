@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="52" x2="448" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B261B"/>
+      <stop offset="1" stop-color="#1E1410"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="170" y1="206" x2="346" y2="372" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3A072"/>
+      <stop offset="1" stop-color="#D26B4E"/>
+    </linearGradient>
+    <linearGradient id="steam" x1="210" y1="108" x2="304" y2="182" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD8BC"/>
+      <stop offset="1" stop-color="#F3A072"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="28" y="28" width="456" height="456" rx="112" fill="url(#bg)"/>
+  <rect x="44" y="44" width="424" height="424" rx="96" stroke="#7B5442" stroke-width="8" stroke-opacity="0.62"/>
+
+  <path d="M180 148C180 126 196 110 212 110C228 110 236 124 236 140C236 154 228 164 220 174C210 186 208 196 208 206" stroke="url(#steam)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M258 136C258 118 272 106 286 106C300 106 308 118 308 132C308 144 302 152 296 160C286 172 284 184 284 194" stroke="url(#steam)" stroke-width="16" stroke-linecap="round"/>
+
+  <rect x="142" y="200" width="210" height="146" rx="42" fill="url(#cup)"/>
+  <rect x="160" y="228" width="174" height="94" rx="28" fill="#2D1C15" fill-opacity="0.42"/>
+  <path d="M352 228H370C403 228 428 253 428 286C428 319 403 344 370 344H352" stroke="#F3A072" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 368H394" stroke="#B8704F" stroke-width="22" stroke-linecap="round"/>
+
+  <circle cx="256" cy="404" r="8" fill="#F1B08A" fill-opacity="0.88"/>
+</svg>
